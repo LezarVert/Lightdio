@@ -1,0 +1,35 @@
+# Rust / Tauri
+/target
+/src-tauri/target
+/src-tauri/gen
+**/*.rs.bk
+
+# Binaires mpv téléchargés pour le packaging (jamais versionnés)
+/src-tauri/binaries/*
+!/src-tauri/binaries/.gitkeep
+
+# Node / frontend
+node_modules
+dist
+dist-ssr
+coverage
+.svelte-kit
+.pnpm-store
+*.local
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Éditeurs / OS
+.idea
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Logs
+*.log
+return.txt
