@@ -1,0 +1,39 @@
+[package]
+name = "lightdio"
+version = "0.1.5"
+description = "Lecteur de musique local et Navidrome/Subsonic"
+authors = ["Vincent Desbeaux"]
+license = "GPL-3.0-or-later"
+edition = "2024"
+rust-version = "1.90"
+
+[lib]
+name = "lightdio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-log = "2"
+tauri-plugin-dialog = "2"
+log = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["process", "net", "sync", "time", "io-util", "macros", "rt"] }
+rusqlite = { version = "0.42.0", features = ["bundled"] }
+walkdir = "2.5.0"
+rayon = "1.12.0"
+lofty = "0.25.5"
+uuid = { version = "1.29.2", features = ["v4", "v5"] }
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png"] }
+souvlaki = "0.9.3"
+tauri-plugin-global-shortcut = "2.4.1"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json"] }
+md-5 = "0.10"
+keyring = "4.2"
+
+[lints.rust]
+unsafe_code = "forbid"

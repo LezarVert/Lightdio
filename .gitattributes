@@ -1,0 +1,15 @@
+# Normalise les fins de ligne : rustfmt est configuré en newline_style = "Unix".
+* text=auto eol=lf
+
+# Fichiers binaires : ne jamais les convertir.
+*.png binary
+*.ico binary
+*.icns binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.mp3 binary
+*.flac binary
+*.wav binary
